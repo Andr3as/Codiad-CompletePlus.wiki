@@ -1,3 +1,5 @@
+#Use the API
+
 Your plugin can add by several ways suggestions.
 
 CompletePlus uses amplify.js to get suggestion of other plugins.
