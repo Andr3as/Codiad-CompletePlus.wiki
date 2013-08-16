@@ -13,22 +13,25 @@ both called every time CompletePlus get called or suggestions get updated
  - the current prefix
  - the current syntax of the file
  - the content before the cursor
- - the text of the current line CompletePlus is called
+ - the text of the current line 
+ - the current token
+ - the current position of the cursor
+ - the current file
 
 
 Use amplify to subscribe to a publication and the following functions to contribute suggestions
 
-###pluginInit(suggestion)
+###bool pluginInit(suggestion)
 These suggestions get selected and ranked by CompletePlus. Use this for suggestions you want to make available every time CompletePlus is called.
  
  - suggestion - (Required) - Either suggestionObject or an array of suggestionObjects
 
-###pluginNormal(suggestion)
+###bool pluginNormal(suggestion)
 These suggestions get selected and ranked by CompletePlus. Use this normally for your suggestions.
 
  - suggestion - (Required) - Either suggestionObject or an array of suggestionObjects
 
-###pluginMajor(suggestion)
+###bool pluginMajor(suggestion)
 #### ! Do not use this function for every suggestion!
 These suggesstions are displayed without any ranking or selection. Use the published pieces of information to select an appropriated suggestion. 
  
