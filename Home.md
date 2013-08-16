@@ -63,10 +63,10 @@ To replace the prefix use ``codiad.Complete.replacePrefix(newValue)``
 
 ##Examples
 `` init: function() { ``
-`` amplify.subscribe("CompletePluginSuggest", function(publishObj) { ``
-`` if (publishObj.syntax == "php") { ``
-`` var suggestion = codiad.Complete.pluginParser("strtolower"); ``
-`` codiad.Complete.pluginNormal(suggestion); ``
-`` } ``
-`` ); ``
-`` } ``
+`` amplify.subscribe("Complete.Normal", function(publishObj) { ``  
+`` if (publishObj.syntax == "php") { ``  
+`` var suggestion = codiad.Complete.pluginParser("strtolower"); ``  
+`` codiad.Complete.pluginNormal(suggestion); ``  
+`` } ``  
+`` ); ``  
+`` } ``  
