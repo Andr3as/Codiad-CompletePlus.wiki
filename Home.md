@@ -67,6 +67,4 @@ To replace the prefix use ``codiad.Complete.replacePrefix(newValue)``
 `` if (publishObj.syntax == "php") { ``  
 `` var suggestion = codiad.Complete.pluginParser("strtolower"); ``  
 `` codiad.Complete.pluginNormal(suggestion); ``  
-`` } ``  
-`` ); ``  
-`` } ``  
+`` });} ``  
