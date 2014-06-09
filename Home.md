@@ -7,7 +7,7 @@ CompletePlus uses amplify.js to get suggestion of other plugins.
 - ``amplify.publish("Complete.Init");`` - called after loading of CompletePlus
 - ``amplify.publish("Complete.Normal", publishObj);`` and 
 - ``amplify.publish("Complete.Major", publishObj);``
-both called every time CompletePlus gets called or suggestions get updated
+both called every time CompletePlus gets called or suggestions get updated  
 - ``amplify.publish( "Complete.Session", publishObj);`` - called each time complete dialog gets visible
 
 - publishObj contains:
