@@ -74,9 +74,11 @@ To replace the prefix use ``codiad.Complete.replacePrefix(newValue, isSnippet)``
 - isSnippet - (Optional) - {Boolean} - If true run suggestion as snippet
 
 ##Examples
-`` init: function() { ``
-`` amplify.subscribe("Complete.Normal", function(publishObj) { ``  
-`` if (publishObj.syntax == "php") { ``  
-`` var suggestion = codiad.Complete.pluginParser("strtolower"); ``  
-`` codiad.Complete.pluginNormal(suggestion); ``  
-`` });} ``  
+``` javascript
+init: function() {
+  amplify.subscribe("Complete.Normal", function(publishObj) {
+    if (publishObj.syntax == "php") {
+      var suggestion = codiad.Complete.pluginParser("strtolower");
+      codiad.Complete.pluginNormal(suggestion);
+});} 
+```
