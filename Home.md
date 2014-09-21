@@ -64,14 +64,14 @@ To parse a suggestion use ``codiad.Complete.pluginParser(suggestion, ranking, ti
 - suggestion - (Required) - {String} - Suggestion text
 - ranking - (Optional) - {String} - Text to rank the suggestion, if not given or null, ranking = suggestion
 - title - (Optional) - {String} - Title to display in the autocomplete dialog, if not given or null, title = suggestion
-- callback - (Optional) - {String} - Callback topic for amplify, if not given or null, callback = ""  
+- callback - (Optional) - {String} - Callback topic for amplify, if not given or null, CompletePlus will finish the completion itself
 - isSnippet - (Optional) - {Boolean} - Wheater the suggestion is an snippet or not (snippets allows f.e. tabstops)
 
 ###Replace prefix after callback
 To replace the prefix use ``codiad.Complete.replacePrefix(newValue, isSnippet)``
 
 - newValue - (Required) - {String} - Text to replace prefix with  
-- isSnippet - {Boolean} - If true run suggestion as snippet
+- isSnippet - (Optional) - {Boolean} - If true run suggestion as snippet
 
 ##Examples
 `` init: function() { ``
