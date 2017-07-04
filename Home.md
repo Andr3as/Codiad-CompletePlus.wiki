@@ -1,6 +1,6 @@
-#Use the API
+# Use the API
 
-####API version: 1.1  
+#### API version: 1.1  
 
 Your plugin can add by several ways suggestions.
 
@@ -25,32 +25,32 @@ both called every time CompletePlus gets called or suggestions get updated
 
 Use amplify to subscribe to a publication and the following functions to contribute suggestions
 
-###bool pluginInit(suggestion)
+### bool pluginInit(suggestion)
 These suggestions get selected and ranked by CompletePlus. Use this for suggestions you want to make available every time CompletePlus is called.
  
  - suggestion - (Required) - Either suggestionObject or an array of suggestionObjects
 
-###bool pluginNormal(suggestion)
+### bool pluginNormal(suggestion)
 These suggestions get selected and ranked by CompletePlus. Use this normally for your suggestions.
 
  - suggestion - (Required) - Either suggestionObject or an array of suggestionObjects
 
-###bool pluginSession(suggestion)
+### bool pluginSession(suggestion)
 These suggestions get selected and ranked by CompletePlus. In difference to pluginNormal these ones are saved until autocomplete either gets closed or is completed.
 
  - suggestion - (Required) - Either suggestionObject or an array of suggestionObjects
 
-###bool pluginMajor(suggestion)
+### bool pluginMajor(suggestion)
 #### ! Do not use this function for every suggestion!
 These suggesstions are displayed without any ranking or selection. Use the published pieces of information to select an appropriated suggestion. 
  
  - suggestion - (Required) - Either suggestionObject or an array of suggestionObjects
 
-###Life duration of a suggestion
+### Life duration of a suggestion
 
 Suggestions of pluginNormal and pluginMajor were delete every time the user types a letter or close the autocomplete.
 
-#####Structure of a suggestionObject
+##### Structure of a suggestionObject
 
 `` {"title": `` Title of the suggestion - displayed in the autocomplete dialog,  
 ``  "suggestion": `` Suggestion text - Information to rank and select the suggestions,  
@@ -67,13 +67,13 @@ To parse a suggestion use ``codiad.Complete.pluginParser(suggestion, ranking, ti
 - callback - (Optional) - {String} - Callback topic for amplify, if not given or null, CompletePlus will finish the completion itself
 - isSnippet - (Optional) - {Boolean} - Wheater the suggestion is an snippet or not (snippets allows f.e. tabstops)
 
-###Replace prefix after callback
+### Replace prefix after callback
 To replace the prefix use ``codiad.Complete.replacePrefix(newValue, isSnippet)``
 
 - newValue - (Required) - {String} - Text to replace prefix with  
 - isSnippet - (Optional) - {Boolean} - If true run suggestion as snippet
 
-##Examples
+## Examples
 ``` javascript
 init: function() {
   amplify.subscribe("Complete.Normal", function(publishObj) {
