@@ -58,7 +58,7 @@ Suggestions of pluginNormal and pluginMajor were delete every time the user type
 ``  "callback": `` Callback topic for amplify (If callback is an emptry string (``""``), CompletePlus completes suggestion with suggestion information),  
 ``  "isSnippet": `` Wheater the suggestion is an snippet or not``}``  
 
-###Parse a suggestion
+### Parse a suggestion
 To parse a suggestion use ``codiad.Complete.pluginParser(suggestion, ranking, title, callback, isSnippet)``
  
 - suggestion - (Required) - {String} - Suggestion text
